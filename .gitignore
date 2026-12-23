@@ -1,0 +1,12 @@
+# dune / opam
+_build/
+_opam/
+*.install
+
+# マシン固有のパスを含むため除外
+compile_commands.json
+
+# Python
+__pycache__/
+
+.DS_Store

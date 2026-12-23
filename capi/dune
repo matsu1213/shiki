@@ -1,0 +1,5 @@
+(executable
+ (name shiki_capi)
+ (modes (native shared_object))
+ (foreign_stubs (language c) (names shiki_stubs))
+ (libraries shiki))

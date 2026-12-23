@@ -1,0 +1,4 @@
+(executable
+ (public_name shiki)
+ (name main)
+ (libraries shiki))
